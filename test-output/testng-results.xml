@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-01T12:01:03 CET" name="Default suite" finished-at="2026-12-01T12:01:06 CET" duration-ms="3052">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:RunDressTest@443118b0]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2026-12-01T12:01:03 CET" name="Default test" finished-at="2026-12-01T12:01:06 CET" duration-ms="3052">
+      <class name="RunDressTest">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:RunDressTest@443118b0]" started-at="2026-12-01T12:01:03 CET" name="setUpClass" finished-at="2026-12-01T12:01:03 CET" duration-ms="225" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@d48673]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:RunDressTest@443118b0]" started-at="2026-12-01T12:01:03 CET" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-01T12:01:06 CET" duration-ms="2728" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Show Women Dress"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Optional[WomenDress]"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.remote.http.ConnectionFailedException">
+            <message>
+              <![CDATA[Unable to establish websocket connection to http://localhost:62609/devtools/browser/78ba1341-83a2-458d-ac6b-79c94317c711
+Build info: version: '4.1.0', revision: '87802e897b'
+System info: host: 'MB_LAPTOP', ip: '10.109.116.51', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.13.1'
+Driver info: driver.version: ChromeDriver]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.remote.http.ConnectionFailedException: Unable to establish websocket connection to http://localhost:62609/devtools/browser/78ba1341-83a2-458d-ac6b-79c94317c711
+Build info: version: '4.1.0', revision: '87802e897b'
+System info: host: 'MB_LAPTOP', ip: '10.109.116.51', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.13.1'
+Driver info: driver.version: ChromeDriver
+at org.openqa.selenium.remote.http.netty.NettyWebSocket.<init>(NettyWebSocket.java:104)
+at org.openqa.selenium.remote.http.netty.NettyWebSocket.lambda$create$3(NettyWebSocket.java:137)
+at org.openqa.selenium.remote.http.netty.NettyClient.openSocket(NettyClient.java:116)
+at org.openqa.selenium.devtools.Connection.<init>(Connection.java:77)
+at org.openqa.selenium.chromium.ChromiumDriver.lambda$new$2(ChromiumDriver.java:124)
+at java.base/java.util.Optional.map(Optional.java:260)
+at org.openqa.selenium.chromium.ChromiumDriver.<init>(ChromiumDriver.java:122)
+at org.openqa.selenium.chrome.ChromeDriver.<init>(ChromeDriver.java:104)
+at org.openqa.selenium.chrome.ChromeDriver.<init>(ChromeDriver.java:91)
+at org.openqa.selenium.chrome.ChromeDriver.<init>(ChromeDriver.java:80)
+at steps.WomenDressSteps.theUserIsInTheIndexPage(WomenDressSteps.java:18)
+at ✽.the user is in the index page(file:///C:/uni/TQS/eclipse-workspace/practica2/src/test/java/features/womendress.feature:5)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.remote.http.ConnectionFailedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:RunDressTest@443118b0]" started-at="2026-12-01T12:01:06 CET" name="tearDownClass" finished-at="2026-12-01T12:01:06 CET" duration-ms="42" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- RunDressTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
